@@ -1,0 +1,8 @@
+/work/
+/backups/
+/outputs/
+/src/generated/
+/node_modules/
+/ZhipTechSecrets.h
+*.env
+*.pem

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="ระบบควบคุมการเข้า–ออกด้วย RFID และ Keypad บน ESP32">
+  <title>Smart Door Lock · ZhipTech</title>
+  <script src="/js/theme.js"></script>
+  <link rel="stylesheet" href="/css/app.css">
+  <link rel="icon" href="/assets/zhiptech-favicon.svg" type="image/svg+xml" sizes="any">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+  <div id="shell"><main id="main" class="initial" tabindex="-1" aria-busy="true"><div class="skeleton"></div><p>กำลังเชื่อมต่อ…</p></main></div>
+  <div id="notice" class="toasts" role="status" aria-live="polite"></div>
+  <dialog id="confirm">
+    <form method="dialog">
+      <h2 id="confirm-title"></h2>
+      <p id="confirm-message"></p>
+      <div class="actions">
+        <button class="button secondary" value="cancel" formnovalidate autofocus>ยกเลิก</button>
+        <button id="confirm-submit" class="button primary" value="confirm">ยืนยัน</button>
+      </div>
+    </form>
+  </dialog>
+  <noscript>เปิด JavaScript เพื่อใช้งานระบบ Smart Door Lock</noscript>
+</body>
+</html>

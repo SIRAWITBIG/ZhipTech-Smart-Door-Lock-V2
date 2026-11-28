@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "options": {
+    "cwd": "${workspaceFolder}",
+    "env": {
+      "ESP32_UPLOAD_PORT": "COM5"
+    },
+    "shell": {
+      "executable": "cmd.exe",
+      "args": ["/d", "/s", "/c"]
+    }
+  },
+  "presentation": {
+    "panel": "dedicated"
+  },
+  "tasks": [
+    {
+      "label": "ESP32: Build and Upload",
+      "type": "shell",
+      "command": "call npm.cmd run build && call npm.cmd run upload -- \"%ESP32_UPLOAD_PORT%\" 460800 --fast --reboot",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "ESP32: First Install",
+      "type": "shell",
+      "command": "call npm.cmd run build && call npm.cmd run upload -- \"%ESP32_UPLOAD_PORT%\" 115200 --install --reboot",
+      "problemMatcher": []
+    }
+  ]
+}
